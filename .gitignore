@@ -8,3 +8,8 @@ __pycache__/
 .vscode/
 # demo database: rebuilt by `python data/reset.py`, never committed
 data/*.duckdb*
+
+# runner state (rebuilt by the app)
+agent_state.json
+action_log.json
+*.tmp
