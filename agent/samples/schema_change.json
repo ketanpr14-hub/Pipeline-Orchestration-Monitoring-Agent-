@@ -1,0 +1,12 @@
+{
+  "cause": "The upstream orders table's column cust_id was renamed to customer_id, a schema change that breaks downstream logic expecting cust_id.",
+  "impact": [
+    "clean_orders",
+    "daily_revenue",
+    "dashboard",
+    "demand_forecast"
+  ],
+  "action": "request_approval",
+  "evidence": "high",
+  "explanation": "The orders data loaded completely (55,000 of 55,000 rows), but the customer ID column now has a different name (customer_id instead of cust_id), so reports that rely on the old name can't find it. Because this is a structural change rather than an incomplete load, rerunning won't fix it and a person should decide how to update the downstream tables."
+}

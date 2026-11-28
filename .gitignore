@@ -1,0 +1,8 @@
+# secrets
+.env
+secrets.env
+
+# local environment and editor
+.venv/
+__pycache__/
+.vscode/

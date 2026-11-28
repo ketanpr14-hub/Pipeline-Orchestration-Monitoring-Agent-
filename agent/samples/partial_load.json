@@ -1,0 +1,12 @@
+{
+  "cause": "The e-commerce extract timed out after 300s, so only 12,000 of the expected 55,000 orders rows were loaded (partial load).",
+  "impact": [
+    "clean_orders",
+    "daily_revenue",
+    "dashboard",
+    "demand_forecast"
+  ],
+  "action": "rerun",
+  "evidence": "high",
+  "explanation": "The job that pulls order data from the e-commerce system ran out of time and only brought in about a fifth of the orders. Reports and forecasts built on that data will be understated until the extract is rerun and the full data is loaded."
+}
