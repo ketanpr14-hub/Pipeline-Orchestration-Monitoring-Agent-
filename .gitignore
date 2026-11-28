@@ -6,3 +6,5 @@ secrets.env
 .venv/
 __pycache__/
 .vscode/
+# demo database: rebuilt by `python data/reset.py`, never committed
+data/*.duckdb*
